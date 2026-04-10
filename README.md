@@ -64,22 +64,10 @@
 - CMake ≥ 3.18
 - CUDA Toolkit (匹配你的 GPU)
 - 已编译安装:
-  - VTK 9.3.1 (RelWithDebInfo) → `D:/devlib/VTK/vtkInstall931-rd`
-  - VTK-m (Kokkos+CUDA 后端)   → `D:/ZK_Workspace/Git/VTK-M/vtkm-install`
-  - Kokkos (CUDA 后端)          → `D:/ZK_Workspace/Git/VTK-M/kokkos-install`
+  - VTK 9.3.1 (RelWithDebInfo) 
+  - VTK-m (Kokkos+CUDA 后端)   
+  - Kokkos (CUDA 后端)         
   - Qt5
-
-### CMake 配置
-
-```bash
-mkdir build && cd build
-cmake .. -G "Visual Studio 17 2022" -A x64 \
-  -DCMAKE_BUILD_TYPE=RelWithDebInfo \
-  -DVTK_INSTALL_ROOT="D:/devlib/VTK/vtkInstall931-rd" \
-  -DVTKM_INSTALL_ROOT="D:/ZK_Workspace/Git/VTK-M/vtkm-install" \
-  -DKOKKOS_INSTALL_ROOT="D:/ZK_Workspace/Git/VTK-M/kokkos-install" \
-  -DCMAKE_CUDA_ARCHITECTURES=75
-```
 
 ### 编译
 
